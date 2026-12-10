@@ -1,6 +1,6 @@
 # Stock minute data and daily price limits
 
-This update covers trading days strictly after 20261016 through 20261208: 37 days.
+This update covers trading days strictly after 20261208 through 20261209: 1 days.
 
 - Root `YYYYMMDD_YYYYMMDD.parquet`: stock minute bars. Existing 20261009_20261016.parquet is preserved.
 - `limits/`: actual daily upper/lower price bounds; read separately from minute bars.
