@@ -1,30 +1,118 @@
 {
-  "generated_at": "2026-12-10T19:09:53+08:00",
-  "after_exclusive": "20261208",
-  "through_inclusive": "20261209",
+  "generated_at": "2026-12-23T10:24:53+08:00",
+  "after_exclusive": "20261209",
+  "through_inclusive": "20261222",
   "trading_days": [
-    "20261209"
+    "20261210",
+    "20261211",
+    "20261214",
+    "20261215",
+    "20261216",
+    "20261217",
+    "20261218",
+    "20261221",
+    "20261222"
   ],
   "rest_days_are_not_missing": true,
   "files": [
     {
-      "path": "20261209_20261209.parquet",
-      "first": "20261209",
-      "last": "20261209",
+      "path": "20261210_20261210.parquet",
+      "first": "20261210",
+      "last": "20261210",
       "kind": "stock_minute_raw",
-      "source_digest": "36d543311d76fea328e6847d81320aaf4cbb4887f0bdc02b05f51c6864685ebb",
-      "sha256": "032faf6cc0995db8eaf9ee3e0031172a95e24e2e4cb2caeda5f24c0a7ecaf80b",
-      "rows": 1219279,
-      "bytes": 16497179
+      "source_digest": "05275467b0977c896f5ead120b3f36fe45f40e32c8ec1f61988b9a098b60ef0c",
+      "sha256": "9c4ea3501dbfc4ed3a9b2f3802dce6e0a1145fd901a9eee80d77014ceb27a5b7",
+      "rows": 1227151,
+      "bytes": 16604124
     },
     {
-      "path": "limits/20261209_20261209.parquet",
-      "first": "20261209",
-      "last": "20261209",
+      "path": "20261211_20261211.parquet",
+      "first": "20261211",
+      "last": "20261211",
+      "kind": "stock_minute_raw",
+      "source_digest": "e13ac49427e0ba10fd227d0911bc7d3d9f70cab4c4d60755febd3166c5be76d7",
+      "sha256": "6a501cf1253cf603feb45d0a1a5375fe4180f9d310de386bbf7e7727f5e5ef56",
+      "rows": 1225334,
+      "bytes": 16744050
+    },
+    {
+      "path": "20261214_20261214.parquet",
+      "first": "20261214",
+      "last": "20261214",
+      "kind": "stock_minute_raw",
+      "source_digest": "6a24b1f0d97d587891738944cf5536c836dc61175aec8e36141c065f54eae2c8",
+      "sha256": "9d582c372e20751f429121eb1e4b82709a8c120051163e427d2e7e4045bf33e1",
+      "rows": 1227972,
+      "bytes": 16606657
+    },
+    {
+      "path": "20261215_20261215.parquet",
+      "first": "20261215",
+      "last": "20261215",
+      "kind": "stock_minute_raw",
+      "source_digest": "66ca6d736c5fa86c29d4438ab7a347a31442948ac2c992d30816178d68b1519a",
+      "sha256": "e806b6fca74820074d91f4178c6f1c44c3958d09d1aec5433fd38a21a588bdfd",
+      "rows": 1222828,
+      "bytes": 16438834
+    },
+    {
+      "path": "20261216_20261216.parquet",
+      "first": "20261216",
+      "last": "20261216",
+      "kind": "stock_minute_raw",
+      "source_digest": "99a4a7f9e593053d9f3671034235b57dc1632774a1954617e3168cd760657c28",
+      "sha256": "5b2ddf2e4bfba7188a18c1c870aca50bf99137e5b0c38b770a605a7d209dd87e",
+      "rows": 1221746,
+      "bytes": 16378736
+    },
+    {
+      "path": "20261217_20261217.parquet",
+      "first": "20261217",
+      "last": "20261217",
+      "kind": "stock_minute_raw",
+      "source_digest": "08511ef98ed122c90ae24f5fb7237bf67260ee9d05a1dfc1e5adb72da32699f8",
+      "sha256": "5f740c501478c30ea476c2eb51285a4210d8434c79e1645fd27fc48ae9edda6a",
+      "rows": 1217283,
+      "bytes": 16039932
+    },
+    {
+      "path": "20261218_20261218.parquet",
+      "first": "20261218",
+      "last": "20261218",
+      "kind": "stock_minute_raw",
+      "source_digest": "5d13b44713367c4774bb435ce9172c5eed3c7cd64a70dfb010cd342dd387e3dd",
+      "sha256": "04adda5654833486de0a91c2b9d33053f9c6be8b1d4d2ffcc7d3f1da4ec66e32",
+      "rows": 1222795,
+      "bytes": 16427185
+    },
+    {
+      "path": "20261221_20261221.parquet",
+      "first": "20261221",
+      "last": "20261221",
+      "kind": "stock_minute_raw",
+      "source_digest": "a9530c235143dc5d755f233e626090d8e75f8ec48bdaa0f52ea1dd3aedfb8a06",
+      "sha256": "5488e520437d03f2eb1fc03f25ec30c081692a2bcd45f3f875328c7a7f6209bd",
+      "rows": 1226601,
+      "bytes": 16052876
+    },
+    {
+      "path": "20261222_20261222.parquet",
+      "first": "20261222",
+      "last": "20261222",
+      "kind": "stock_minute_raw",
+      "source_digest": "7182566237f2fe919ae8748ba0c01f8a1dae8e12ddf74fc2f82a80692b30cca1",
+      "sha256": "e9629db810739b16304261a68db7a8fea89e408a00b813079d76abae1c9ca48a",
+      "rows": 1223157,
+      "bytes": 16424775
+    },
+    {
+      "path": "limits/20261210_20261222.parquet",
+      "first": "20261210",
+      "last": "20261222",
       "kind": "daily_actual_limit_prices",
-      "rows": 5660,
-      "bytes": 58890,
-      "sha256": "9852d65e9c7ebcebac561127ce42d9b00b14ebfd832bdbed1bde1db1411b089b"
+      "rows": 50936,
+      "bytes": 315103,
+      "sha256": "ab9e1e730512bb86519b91bce48ff9fde6413830cba9e411cc61c0797add038e"
     }
   ],
   "minute_contract": "Same symbol/date MultiIndex and exact Arrow field types as 20261009_20261016.parquet; raw unadjusted prices.",
